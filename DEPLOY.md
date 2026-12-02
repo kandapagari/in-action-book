@@ -19,11 +19,11 @@ fully static.
 6. **Output directory**: `dist` (default).
 7. **Node.js version**: 22.x (matches `.nvmrc`).
 8. **Environment variables**:
-   - `SITE_URL` — optional. Set this to the production URL once a custom
-     domain is attached (e.g. `https://action-models.com`). It's read by
-     `astro.config.mjs` and used for canonical URLs, RSS `<link>`, and
-     sitemap absolute URLs. Without it the build falls back to
-     `https://action-models-book.vercel.app`.
+   - `SITE_URL` — optional override of the canonical origin. Leave it unset
+     (or set it to `https://action-models.kandapagari.me`) so canonical URLs,
+     RSS, the sitemap, and Open Graph tags all use the production domain.
+     `astro.config.mjs` falls back to that domain when the variable is absent.
+     Do not set it back to the old `*.vercel.app` host.
    - `PUBLIC_GOOGLE_SITE_VERIFICATION` — optional. The token Google Search
      Console generates for the "HTML tag" verification method. When set,
      the layout emits the corresponding `<meta name="google-site-verification">`
@@ -62,7 +62,7 @@ serverless function (`prerender = false`), so any AI agent can read and
 search the whole book from one URL — no install, always current:
 
 ```
-https://action-models-book.vercel.app/api/mcp/
+https://action-models.kandapagari.me/api/mcp/
 ```
 
 It exposes four read-only tools (`get_table_of_contents`, `get_section`,
@@ -73,7 +73,7 @@ It exposes four read-only tools (`get_table_of_contents`, `get_section`,
 {
   "mcpServers": {
     "action-models-book": {
-      "url": "https://action-models-book.vercel.app/api/mcp/"
+      "url": "https://action-models.kandapagari.me/api/mcp/"
     }
   }
 }
@@ -92,7 +92,7 @@ back to the book. To make Google actually index it:
 
 1. Visit <https://search.google.com/search-console> and click
    **Add property → URL prefix**.
-2. Paste the production URL (currently `https://action-models-book.vercel.app/`,
+2. Paste the production URL (currently `https://action-models.kandapagari.me/`,
    or your custom domain).
 3. Choose the **HTML tag** verification method. Google shows a snippet like
    `<meta name="google-site-verification" content="abc123..." />`. Copy the

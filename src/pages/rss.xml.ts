@@ -27,7 +27,7 @@ export const GET: APIRoute = async (context) => {
     title: 'Action Models for Robot Learning',
     description:
       'New sections of the open-access textbook Action Models for Robot Learning, by Pavan Kumar Kandapagari, as they are drafted.',
-    site: context.site ?? 'https://action-models-book.vercel.app',
+    site: context.site ?? 'https://action-models.kandapagari.me',
     items,
     customData: '<language>en-us</language>',
   });

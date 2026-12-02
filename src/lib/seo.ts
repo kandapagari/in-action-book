@@ -27,11 +27,11 @@ export function excerpt(html: string, maxLen = 160): string {
 // Structured data (JSON-LD) — single source of truth for the author/book
 // entity graph. The Person and Book are defined once here and referenced by
 // @id elsewhere so search engines can stitch the nodes into one entity. The
-// canonical production origin is fixed (the site lives on this subdomain);
-// the @id IRIs must be stable, so it is hardcoded rather than read from env.
+// canonical production origin. The @id IRIs must stay stable, so this is
+// hardcoded to the production domain rather than read from env.
 // ---------------------------------------------------------------------------
 
-export const SITE = 'https://action-models-book.vercel.app';
+export const SITE = 'https://action-models.kandapagari.me';
 
 export const PERSON_ID = `${SITE}/about/#person`;
 export const BOOK_ID = `${SITE}/#book`;

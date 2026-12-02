@@ -153,7 +153,7 @@ for Cursor, Claude Desktop, and other clients. See [`DEPLOY.md`](./DEPLOY.md)
 
 A [`CITATION.cff`](./CITATION.cff) at the repo root drives GitHub's
 "Cite this repository" button (BibTeX + APA). The same reference is also
-on the site at [`/cite/`](https://action-models-book.vercel.app/cite/).
+on the site at [`/cite/`](https://action-models.kandapagari.me/cite/).
 It is a living open-access draft — cite it with the date you accessed it.
 
 ```bibtex
@@ -162,7 +162,7 @@ It is a living open-access draft — cite it with the date you accessed it.
   title     = {Action Models for Robot Learning},
   year      = {2026},
   publisher = {Self-published},
-  url       = {https://action-models-book.vercel.app},
+  url       = {https://action-models.kandapagari.me},
   note      = {Open-access living draft}
 }
 ```
