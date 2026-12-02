@@ -9,7 +9,7 @@ import rehypeKatex from 'rehype-katex';
 import remarkStripH1 from './src/lib/remark-strip-h1.mjs';
 import rehypeTableWrap from './src/lib/rehype-table-wrap.mjs';
 
-const SITE_URL = process.env.SITE_URL ?? 'https://action-models-book.vercel.app';
+const SITE_URL = process.env.SITE_URL ?? 'https://action-models.kandapagari.me';
 
 // Astro 6 no longer has a `hybrid` output value (it was collapsed into the
 // `static` + per-route opt-out model). All pages stay statically prerendered;

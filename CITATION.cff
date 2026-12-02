@@ -7,7 +7,7 @@ abstract: >-
 authors:
   - family-names: "Kandapagari"
     given-names: "Pavan Kumar"
-url: "https://action-models-book.vercel.app"
+url: "https://action-models.kandapagari.me"
 repository-code: "https://github.com/kandapagari/in-action-book"
 keywords:
   - "robot learning"
@@ -25,5 +25,5 @@ preferred-citation:
   year: 2026
   publisher:
     name: "Self-published"
-  url: "https://action-models-book.vercel.app"
+  url: "https://action-models.kandapagari.me"
   notes: "Open-access living draft; cite with the date you accessed it."

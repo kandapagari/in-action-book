@@ -1,12 +1,12 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
 
-const endpoint = 'https://action-models-book.vercel.app/api/mcp/';
+const endpoint = 'https://action-models.kandapagari.me/api/mcp/';
 
 const cursorConfig = `{
   "mcpServers": {
     "action-models-book": {
-      "url": "https://action-models-book.vercel.app/api/mcp/"
+      "url": "https://action-models.kandapagari.me/api/mcp/"
     }
   }
 }`;
@@ -15,7 +15,7 @@ const claudeConfig = `{
   "mcpServers": {
     "action-models-book": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://action-models-book.vercel.app/api/mcp/"]
+      "args": ["-y", "mcp-remote", "https://action-models.kandapagari.me/api/mcp/"]
     }
   }
 }`;

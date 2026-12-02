@@ -1,7 +1,7 @@
 # SEO — *Action Models for Robot Learning*
 
 This file documents the on-page SEO that ships with the site and the off-page
-work only the author can do. Canonical site URL: <https://action-models-book.vercel.app>.
+work only the author can do. Canonical site URL: <https://action-models.kandapagari.me>.
 
 ## The realistic picture
 
@@ -31,7 +31,7 @@ work only the author can do. Canonical site URL: <https://action-models-book.ver
 ## Off-page action checklist (author to-do)
 
 ### 1. Profile + link consistency (do these first)
-Add the site URL `https://action-models-book.vercel.app` to every profile, and
+Add the site URL `https://action-models.kandapagari.me` to every profile, and
 keep the **name and one-line bio byte-identical everywhere** (entity consistency
 is the whole game):
 
@@ -70,7 +70,7 @@ Once these exist, **add the new URLs to `sameAs`** in `site/src/lib/seo.ts`
 - [ ] **Google Search Console** — verify the property. The site already supports
       a verification meta tag via the `PUBLIC_GOOGLE_SITE_VERIFICATION` env var
       (set it in Vercel; it's emitted in `<head>` by `SiteLayout.astro`).
-- [ ] Submit the sitemap: `https://action-models-book.vercel.app/sitemap-index.xml`.
+- [ ] Submit the sitemap: `https://action-models.kandapagari.me/sitemap-index.xml`.
 - [ ] **URL Inspection → Request Indexing** for the **home** and **About**
       pages first (these carry the `Person`/`Book` entity), then key sections.
 - [ ] (Optional) **Bing Webmaster Tools** — same sitemap submission.
